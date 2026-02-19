@@ -22,10 +22,10 @@ function Card(props) {
         style={{ height: 150, width: 150, borderRadius: 75 }}
       ></Image>
       <Text style={{ fontSize: 18, fontStyle: "italic" }}>
-        NAme:{props.name}
+        Name:{props.name}
       </Text>
       <Text style={{ fontSize: 18, fontStyle: "italic" }}>
-        PRice:{props.price}
+        Price:{props.price}
       </Text>
       <Button title="BUY NOW"></Button>
       <Button title="ADDTOCART"></Button>
@@ -37,9 +37,9 @@ const styles = StyleSheet.create({
   box: {
     height: 300,
     width: 250,
-    backgroundColor: "#43a2ba",
-    display: "flex",
+    backgroundColor: "rgb(64, 183, 206)",
     borderRadius: 30,
+    display: "flex",
     justifyContent: "center",
     alignItems: "center",
     padding: 40,

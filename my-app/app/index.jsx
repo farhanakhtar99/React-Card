@@ -14,7 +14,7 @@ export default function Index() {
   return (
     <ScrollView style={styles.box}>
       <Card
-        name="T-shir"
+        name="T-shirt"
         price="5000"
         image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcAUioMRqtwqMnztNK9CB98U35MmEMw4qVQg&s"
       ></Card>
